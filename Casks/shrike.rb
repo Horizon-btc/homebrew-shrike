@@ -8,7 +8,7 @@ cask "shrike" do
   url "https://github.com/privkeyio/shrike/releases/download/v#{version}-blake2b.1/Shrike-#{version}-1-#{arch}-unsigned.dmg"
   name "Shrike Bitcoin Wallet"
   desc "Bitcoin wallet application"
-  homepage "https://shrikewallet.com"
+  homepage "https://shrikewallet.com/"
 
   depends_on :macos
 
