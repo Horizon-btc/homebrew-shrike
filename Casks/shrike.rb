@@ -1,5 +1,5 @@
 cask "shrike" do
-  arch arm: "aarch64", intel: "x86_64"
+  arch arm: "arm64", intel: "x86_64"
 
   version "2.5.7"
   sha256 arm:   "f591ab7f367f89154dba31a6ca226e300cb8357228bbdbd7f7d92acb1ff4e281",
