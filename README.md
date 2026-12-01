@@ -1,17 +1,10 @@
-# Horizon-btc Tap
+# Shrike Tap
 
-## How do I install these formulae?
+## How do I install this Cask?
 
-`brew install horizon-btc/tap/<formula>`
+`brew install horizon-btc/shrike/shrike`
 
-Or `brew tap horizon-btc/tap` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "horizon-btc/tap"
-brew "<formula>"
-```
+Or `brew tap horizon-btc/tap` and then `brew install shrike`.
 
 ## Documentation
 
