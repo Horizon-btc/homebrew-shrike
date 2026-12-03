@@ -1,9 +1,9 @@
 cask "shrike" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.5.7-blake2b.1"
-  sha256 arm:   "f591ab7f367f89154dba31a6ca226e300cb8357228bbdbd7f7d92acb1ff4e281",
-         intel: "50053acd8d7974c208d510328da26f34dd121f8fd7a37c00e4c91978e75b6053"
+  version "2.5.7-blake2b.2"
+  sha256 arm:   "542fd88e7d197fdb9ef6fcb1733bb317055b2b3ea7b3be872efdc5e4b51d5440",
+         intel: "c2074eceb42a3cafdf7799ae0de5bf9dd187f9f2eed286ab1c2560ca3bbedfb5"
 
   url "https://github.com/privkeyio/shrike/releases/download/v#{version}/Shrike-#{version.sub("-blake2b.", "-")}-#{arch}-unsigned.dmg"
   name "Shrike Bitcoin Wallet"
